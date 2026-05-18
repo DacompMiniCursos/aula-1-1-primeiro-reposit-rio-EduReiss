@@ -29,3 +29,11 @@ Preparo : 40min
     2    Coloque em uma forma untada e enfarinhada.
 
     3    Leve o bolo de fubá ao forno preaquecido e deixe assar por cerca de 40 minutos.
+
+#Histórico
+0a9a11f (HEAD -> master) Adicionei o modo de preparo do bolo de fubá
+d55d792 Adicionei os utensílios necessários para a receita
+2642920 Adicionada a Lista de Ingredientes
+0626381 Adicionei o título: Receita de bolo de Fubá
+d06ab0e chore: adicionei o gitignore
+2d740b8 Criação do README e do Soma.py
