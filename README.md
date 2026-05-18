@@ -13,3 +13,9 @@ Ingredientes:
     1 copo de leite
     1 colher (sopa) de fermento em pó
 
+Utensílios:
+
+    Liquidificador
+    Copo medidor
+    Formo de bolo
+    Prato de sobremesa
