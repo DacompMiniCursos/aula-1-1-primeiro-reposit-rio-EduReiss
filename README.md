@@ -19,3 +19,13 @@ Utensílios:
     Copo medidor
     Formo de bolo
     Prato de sobremesa
+
+
+Modo de preparo :
+Preparo : 40min
+
+    1    Bata todos os ingredientes no liquidificador.
+
+    2    Coloque em uma forma untada e enfarinhada.
+
+    3    Leve o bolo de fubá ao forno preaquecido e deixe assar por cerca de 40 minutos.
