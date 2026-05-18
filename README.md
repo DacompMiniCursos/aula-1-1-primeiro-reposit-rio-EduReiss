@@ -33,7 +33,8 @@ Preparo : 40min
 Serve até 6 pessoas
 
 #Histórico
-fd7896a (HEAD -> master) feat: Adição do histórico de versões no README
+3db57d1 (HEAD -> master) docs: Adicionado quantas pessoas a receita serve
+fd7896a feat: Adição do histórico de versões no README
 0a9a11f Adicionei o modo de preparo do bolo de fubá
 d55d792 Adicionei os utensílios necessários para a receita
 2642920 Adicionada a Lista de Ingredientes
